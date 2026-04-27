@@ -1,3 +1,7 @@
+# Mermaid-sync runtime artefacts
+backup.log
+/diagrams/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
